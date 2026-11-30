@@ -87,7 +87,7 @@ Ask me in person for other stories that I'm afraid to share with the internet. â
 <!--QUOTES-->
 <!--![](https://quotes-github-readme.vercel.app/api?type=horizontal&width=25&theme=nord&no-bg=true)-->
 
-<div align="center">
+<!--<div align="center">
   <table>
     <tr>
       <td valign="top">
@@ -126,7 +126,7 @@ Ask me in person for other stories that I'm afraid to share with the internet. â
     </tr>
   </table>
 </div>
-
+-->
 
 
 <hr>
