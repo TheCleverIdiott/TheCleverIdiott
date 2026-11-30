@@ -15,9 +15,23 @@
 </div> 
 
 
+
+<!--<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=thecleveridiott&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95587262%3Fu%3D7cc26e2f8fd7a267c3132e517981b199f3312d11%26v%3D4" alt="thecleveridiott hero visual" />
+</p>-->
+
+
+<!--<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />-->
+
+
+
 <div align="left">
 <img src="https://komarev.com/ghpvc/?username=thecleveridiott&label=Profile%20views&color=0e75b6&style=flat-square" alt="thecleveridiott" />
 </div>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=thecleveridiott&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95587262%3Fu%3D7cc26e2f8fd7a267c3132e517981b199f3312d11%26v%3D4" alt="thecleveridiott hero visual" />
+</p>
 
 
 <!-- <a href="https://app.daily.dev/aritraghosh"><img align="right" alt="Aritra Ghosh's Dev Card" width="230" src="https://github.com/TheCleverIdiott/TheCleverIdiott/blob/main/devcard.png"></img></a> -->
