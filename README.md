@@ -224,14 +224,14 @@ Ask me in person for other stories that I'm afraid to share with the internet. â
 <p align="left">
 <a href="https://the-clever-idiot.medium.com/how-to-make-your-github-profile-stand-out-4c69fff76f63"><img src="https://github.com/TheCleverIdiott/TheCleverIdiott/blob/main/assets/img/blog2.png" width="180px" align="left"/></a>
 <a href="https://the-clever-idiot.medium.com/how-to-make-your-github-profile-stand-out-4c69fff76f63"><strong>Make your GitHub profile stand out!</strong></a>
-<br/>There are innumerable GitHub accounts but how does one make theirs extraordinary? This article provides the full list of cool GitHub features and tweaks to make your profile look amazing. Create a new repository with the same name as your username and make sure all the underlined options are fulfilled...<a href="https://the-clever-idiot.medium.com/how-to-make-your-github-profile-stand-out-4c69fff76f63">(Read More)</a> </p> <br/> <br/>
+<br/>There are innumerable GitHub accounts, but how does one make theirs extraordinary? This article provides the full list of cool GitHub features and tweaks to make your profile look amazing. Create a new repository with the same name as your username and make sure all the underlined options are fulfilled...<a href="https://the-clever-idiot.medium.com/how-to-make-your-github-profile-stand-out-4c69fff76f63">(Read More)</a> </p> <br/> <br/>
 
 <a href="https://medium.com/@the-clever-idiot/"><img src="https://img.shields.io/badge/More Blogs-Click Here-green?style=for-the-badge"></a>
 
 
 <hr>
 
-<p align="center">Watch a dinosaur jump over cactuses for no apparent reason? :)</p>
+<p align="center">Watch a dinosaur jump over cacti for no apparent reason? :)</p>
 <p align="center"><img src="https://github.com/TheCleverIdiott/TheCleverIdiott/blob/main/assets/Dino_non-birthday_version.gif"/></p>
  
 <div align="center">
